@@ -1,0 +1,22 @@
+{
+  "deck": [
+    {
+      "card_uuid": "044e7db1-a470-5c5d-812c-5ebfdfacb1b1",
+      "card_name": "Ezio Auditore da Firenze",
+      "scryfall_id": "dae9ee75-30b8-4e24-af8b-031c816d3221"
+    },
+    {
+      "card_uuid": "642b71eb-8669-5621-9b0a-a09c8d1ebac2",
+      "card_name": "Leonardo da Vinci",
+      "scryfall_id": "283d04a5-3639-42de-b940-ffa7e609e527"
+    }
+  ],
+  "sideboard": [],
+  "meta": {
+    "name": "123",
+    "description": "",
+    "tags": "",
+    "thumbnail_card": "Leonardo da Vinci",
+    "thumbnail_scryfall_id": "283d04a5-3639-42de-b940-ffa7e609e527"
+  }
+}

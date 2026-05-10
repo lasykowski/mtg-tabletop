@@ -1,0 +1,513 @@
+{
+  "deck": [
+    {
+      "card_uuid": "00f7e2ce-2c04-5f9b-9142-afa321894d76",
+      "card_name": "Desert of the Fervent",
+      "scryfall_id": "6795edf2-3134-45d1-87bf-d96213c37c89"
+    },
+    {
+      "card_uuid": "06c6b0ea-067b-59de-8b27-d38515672948",
+      "card_name": "Arms Dealer",
+      "scryfall_id": "aa460a11-afd1-4997-89ac-6a64af63db55"
+    },
+    {
+      "card_uuid": "0747baf0-032d-5255-8b94-2352087f85f4",
+      "card_name": "You See a Pair of Goblins",
+      "scryfall_id": "b69e7200-96ea-4455-83cc-0a497d56efe5"
+    },
+    {
+      "card_uuid": "0b527f6e-914b-5f23-9b3e-bf428c4796e2",
+      "card_name": "Hall of Triumph",
+      "scryfall_id": "634fd988-5d5c-4637-b7fd-05a41798ead8"
+    },
+    {
+      "card_uuid": "0dec2d4d-0035-5c6b-ab6f-d15d66390d5c",
+      "card_name": "Volley Veteran",
+      "scryfall_id": "7fc914fe-e699-4a21-aa09-f3573d020b87"
+    },
+    {
+      "card_uuid": "0ecf4a89-44f9-5c9a-9ecd-422702e44ef2",
+      "card_name": "Goblin Rabblemaster",
+      "scryfall_id": "bce84a87-093a-42de-9696-8c3250e0f33b"
+    },
+    {
+      "card_uuid": "19417d80-0a6d-5b04-9a0f-2d74af77c1ed",
+      "card_name": "Goblin Diplomats",
+      "scryfall_id": "4ad346cb-c3e5-4aea-8de6-bb62827e25a9"
+    },
+    {
+      "card_uuid": "19430371-dfa9-50f1-90a5-b1f2922d5a81",
+      "card_name": "Smoldering Crater",
+      "scryfall_id": "4f5da73c-108d-4f59-84e1-b40fc88967ab"
+    },
+    {
+      "card_uuid": "1bfedd4e-1a6c-5049-9fee-c6d6e7ba8875",
+      "card_name": "Mogg War Marshal",
+      "scryfall_id": "e6da34e4-3ad6-40a2-be7f-0b2cb6fa2be7"
+    },
+    {
+      "card_uuid": "23e4cd8d-0337-5b60-a57c-54ecf0850c90",
+      "card_name": "Gempalm Incinerator",
+      "scryfall_id": "c8bbb06d-147c-4423-8bbd-e47a1f0a85aa"
+    },
+    {
+      "card_uuid": "2601ec8c-460b-5381-8bb6-d43cd1a4fcad",
+      "card_name": "Quest for the Goblin Lord",
+      "scryfall_id": "e23adb09-d216-47f5-a7d4-cb6a2ce48ada"
+    },
+    {
+      "card_uuid": "277664ab-1726-522c-bb53-b3e25e77d43c",
+      "card_name": "Goblin Matron",
+      "scryfall_id": "862409e1-33e0-474c-8627-b03d25b654b9"
+    },
+    {
+      "card_uuid": "2ed62ee3-84b6-568b-a09a-1d39904fade0",
+      "card_name": "Goro-Goro, Disciple of Ryusei",
+      "scryfall_id": "1ca736c7-35a9-48c7-b5a9-69b2a6e33ad0"
+    },
+    {
+      "card_uuid": "2fe94e9e-4c1f-5e52-aa53-dcf95a02ca2b",
+      "card_name": "Massive Raid",
+      "scryfall_id": "8b16fbd8-fb62-4f75-92b3-a6295d95b327"
+    },
+    {
+      "card_uuid": "32c6af93-5535-5353-9798-61da9127cca5",
+      "card_name": "Skullclamp",
+      "scryfall_id": "04733881-38a3-404c-837f-fad3fc5a5647"
+    },
+    {
+      "card_uuid": "3f226ac8-07c4-5c6d-ba52-617246e09079",
+      "card_name": "Goblin Traprunner",
+      "scryfall_id": "36f0fd37-eb34-418d-b136-03d816c93034"
+    },
+    {
+      "card_uuid": "4bae68cd-faa5-5b6e-98c2-54d9226683c2",
+      "card_name": "Conspicuous Snoop",
+      "scryfall_id": "5d878dab-5ed2-4ef3-b2c7-472290892854"
+    },
+    {
+      "card_uuid": "4d1221f8-9a5a-5f4e-ae6a-d01cf717f9ad",
+      "card_name": "Bloodmark Mentor",
+      "scryfall_id": "734ad23e-7603-4625-b8e3-54466ad86736"
+    },
+    {
+      "card_uuid": "4d6d76bc-9f24-5b4d-be18-28d209c5e8f0",
+      "card_name": "Den of the Bugbear",
+      "scryfall_id": "f231caf8-56c0-4719-a90d-5e5efbee3148"
+    },
+    {
+      "card_uuid": "515fce14-605b-5768-b743-e8497b583d38",
+      "card_name": "Coat of Arms",
+      "scryfall_id": "2602f046-5e79-4a8a-a5b1-b7c3cbb307fc"
+    },
+    {
+      "card_uuid": "5b9f1b27-625b-5570-97fc-e66eb9a9210a",
+      "card_name": "Battle Cry Goblin",
+      "scryfall_id": "9766a427-2bb3-4028-a502-d1194cdc93aa"
+    },
+    {
+      "card_uuid": "5c3106d2-6e96-5948-98a6-b158bfdaf2c6",
+      "card_name": "Goblin Rally",
+      "scryfall_id": "38b8c2a5-d84f-44c7-85dd-50c78f8b47da"
+    },
+    {
+      "card_uuid": "5c6154bd-b89e-55d6-bdd4-c67baa208ce5",
+      "card_name": "Boggart Shenanigans",
+      "scryfall_id": "e0bed87a-790a-4bf7-8a85-16fe6bfa04f0"
+    },
+    {
+      "card_uuid": "5e356aff-7c5d-5411-ad67-ecf143b03e46",
+      "card_name": "Squee, the Immortal",
+      "scryfall_id": "a3974c62-a524-454e-9ce7-2c23b704e5cb"
+    },
+    {
+      "card_uuid": "603996b8-8bf3-5b93-a2e5-0ff2e46825e4",
+      "card_name": "Pashalik Mons",
+      "scryfall_id": "ca20a650-65b0-4714-b7ce-0481af3db377"
+    },
+    {
+      "card_uuid": "62d8b41b-c7c3-55e6-9a43-9a9f8d1568f1",
+      "card_name": "Castle Embereth",
+      "scryfall_id": "eb4126a6-5f79-4dad-8d18-e279ca19d2b2"
+    },
+    {
+      "card_uuid": "632b715b-859e-5189-88da-5b18cb645c3c",
+      "card_name": "Goblin Grenade",
+      "scryfall_id": "83e94cc0-dc8e-4e5f-ac6d-c047379420bf"
+    },
+    {
+      "card_uuid": "6684a157-f595-509e-a3b6-3507ff9123b6",
+      "card_name": "Goblin Bushwhacker",
+      "scryfall_id": "0ad8738e-ea8e-4e26-be20-5e99e141222e"
+    },
+    {
+      "card_uuid": "6862c1c4-ef6a-57f1-979c-37baad31b281",
+      "card_name": "Goblin Ringleader",
+      "scryfall_id": "b6b2cd77-9552-48b1-80cb-26966323c1ea"
+    },
+    {
+      "card_uuid": "74aaa925-f698-5f23-b1a2-5dcde4a58033",
+      "card_name": "Forgotten Cave",
+      "scryfall_id": "02c07a1b-1669-42f3-930a-8a4957e6a97b"
+    },
+    {
+      "card_uuid": "8183f323-0f97-5d2f-968e-dbf1c7944f94",
+      "card_name": "Krenko, Tin Street Kingpin",
+      "scryfall_id": "3425e774-2b71-46be-9f58-9cbc121384cd"
+    },
+    {
+      "card_uuid": "827c992c-59d1-59d3-8ecc-c7f02612978d",
+      "card_name": "Trumpet Blast",
+      "scryfall_id": "6f3e8c1c-481e-4f90-8eeb-29584d157f1f"
+    },
+    {
+      "card_uuid": "8857aa11-9f31-5623-a398-736d63b5ab02",
+      "card_name": "Goblin Chirurgeon",
+      "scryfall_id": "2b710c21-e9f5-4660-80f6-2104ec65f63f"
+    },
+    {
+      "card_uuid": "8a787bb5-3d1e-5ed4-a07b-99801816b176",
+      "card_name": "Tuktuk the Explorer",
+      "scryfall_id": "b17f5403-7692-41ca-a3c9-b81c31bddc00"
+    },
+    {
+      "card_uuid": "8fe221ea-3fbd-5c33-bbfe-c90887c3f5c6",
+      "card_name": "Foundry Street Denizen",
+      "scryfall_id": "a328c8d8-a404-43b5-8c79-2e79d639fb40"
+    },
+    {
+      "card_uuid": "90705bc7-0ad6-5f95-944c-b6ffb7f79354",
+      "card_name": "Goblin Sharpshooter",
+      "scryfall_id": "4f72e9e2-ed47-40ff-bc2e-8446ef545022"
+    },
+    {
+      "card_uuid": "9075708d-9c83-519c-aa81-465d35078747",
+      "card_name": "Goblin King",
+      "scryfall_id": "4b266935-25ea-49c5-a1da-57c22a4362fd"
+    },
+    {
+      "card_uuid": "9aeb3e5b-1aca-52f8-b4a6-78ab970d3a3c",
+      "card_name": "Goblin Piledriver",
+      "scryfall_id": "e754551e-a3cb-45f4-8106-a22dcf2c567a"
+    },
+    {
+      "card_uuid": "9b2d4e9d-9a7b-5ac0-83e6-f2a4bc809903",
+      "card_name": "Goblin Lackey",
+      "scryfall_id": "fb673948-a6fd-4dbf-9239-6f67c2b6b8d0"
+    },
+    {
+      "card_uuid": "9e31b423-8a4d-59b8-8196-aea1263da4a7",
+      "card_name": "Goblin Cratermaker",
+      "scryfall_id": "86ecaedc-08f1-4de7-aae8-056df57940e0"
+    },
+    {
+      "card_uuid": "9e96544f-e5c3-5606-b88f-637b27b5b749",
+      "card_name": "Warren Instigator",
+      "scryfall_id": "a47fe35f-859c-4663-a4dd-f7ca38e1099a"
+    },
+    {
+      "card_uuid": "9fbcdca2-b562-5789-bbeb-dfbf22662a15",
+      "card_name": "Goblin Chieftain",
+      "scryfall_id": "2947ed5b-a57d-452e-a711-a4a9d1f89af7"
+    },
+    {
+      "card_uuid": "a48f295e-926f-52ac-9c4b-79210825eb5b",
+      "card_name": "Impact Tremors",
+      "scryfall_id": "56fb4035-197b-4d28-9bf7-bb62c304067e"
+    },
+    {
+      "card_uuid": "a62ebd0e-9c63-5032-b7d9-6ec7712f256e",
+      "card_name": "Vanquisher's Banner",
+      "scryfall_id": "8162961c-bfe0-4e30-bad4-f473bf582f21"
+    },
+    {
+      "card_uuid": "a6a758df-31e3-523a-accb-ed03e7d84ff3",
+      "card_name": "Beetleback Chief",
+      "scryfall_id": "274897aa-fe1a-454a-be66-7c50761c252e"
+    },
+    {
+      "card_uuid": "a7d4f50e-491d-58e1-a39c-fd48ee637c71",
+      "card_name": "Goblin Instigator",
+      "scryfall_id": "f32d7ce5-078b-40ff-8ecb-34309a0e3719"
+    },
+    {
+      "card_uuid": "aa7acaf7-1fe4-5a50-9e65-bd8e183c8ce9",
+      "card_name": "Thousand-Year Elixir",
+      "scryfall_id": "2b6ccfdc-acfb-4e73-a583-0c6964b86083"
+    },
+    {
+      "card_uuid": "ab9a1ca9-513c-5e63-be64-d43efa449e3e",
+      "card_name": "Mob Justice",
+      "scryfall_id": "b790d789-bb21-4119-a0e3-43af9bef8acc"
+    },
+    {
+      "card_uuid": "b2060664-c1fc-500a-a56d-d4dd70a064f4",
+      "card_name": "Goblin Recruiter",
+      "scryfall_id": "61bd1548-2ffa-4705-ba88-913f37d4ce92"
+    },
+    {
+      "card_uuid": "b6281bbf-fdc4-5dec-94b9-d25e57bc40ee",
+      "card_name": "Goblin Motivator",
+      "scryfall_id": "a8316055-6e67-4481-8dc6-9255e77fde0a"
+    },
+    {
+      "card_uuid": "b89eb386-4487-5f63-afe7-45c7a12a088d",
+      "card_name": "Hordeling Outburst",
+      "scryfall_id": "e4138531-ef42-4c56-864e-d3525a4f2082"
+    },
+    {
+      "card_uuid": "b96981ad-1bd1-585b-97cc-254b40343852",
+      "card_name": "Brightstone Ritual",
+      "scryfall_id": "5b08b0a6-c94e-4407-8a24-c8202497b5f2"
+    },
+    {
+      "card_uuid": "bbbbd166-2a0c-5b8c-bb95-0a86cd12ea78",
+      "card_name": "Goblin Wardriver",
+      "scryfall_id": "6fb10750-4037-4630-82d3-bb068c335e48"
+    },
+    {
+      "card_uuid": "bbdc9bb3-6870-5cc3-a7fa-8d17728097aa",
+      "card_name": "Dragon Fodder",
+      "scryfall_id": "9eab4120-e7d8-4132-a304-30b88e3175e2"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c1f98960-ef31-5ec9-af8d-d6d56169047b",
+      "card_name": "Mountain",
+      "scryfall_id": "a7aae748-27d8-48f8-beb2-8e0192d7cc5c"
+    },
+    {
+      "card_uuid": "c35b1245-fbef-544a-baff-43cc46d48ef7",
+      "card_name": "Muxus, Goblin Grandee",
+      "scryfall_id": "de974053-a1b2-4ee6-96be-3b5e9f9b290a"
+    },
+    {
+      "card_uuid": "c3ac4c31-5b04-5473-8f33-ebf235a60a0b",
+      "card_name": "Hobgoblin Bandit Lord",
+      "scryfall_id": "09e9dc36-f2d8-4384-98cb-e44c00b02433"
+    },
+    {
+      "card_uuid": "c3fb2c28-dadb-5ca7-90d7-d05677605c3f",
+      "card_name": "Heraldic Banner",
+      "scryfall_id": "2e349af5-3f25-46d3-908e-83b2f6028b95"
+    },
+    {
+      "card_uuid": "d236a672-fbf8-5cd3-9efa-1c1d6bcd5e7a",
+      "card_name": "Throne of the God-Pharaoh",
+      "scryfall_id": "fe402b8e-f966-4971-90a5-950d8cff5025"
+    },
+    {
+      "card_uuid": "d899942a-ee50-5305-ab9c-5000f9bb3708",
+      "card_name": "Siege-Gang Commander",
+      "scryfall_id": "9b8a232d-7289-48c2-9160-54c1c4154721"
+    },
+    {
+      "card_uuid": "e420f238-3fa0-5c5f-a4ca-d427876661c8",
+      "card_name": "Skirk Prospector",
+      "scryfall_id": "62bb7a32-aa8a-49ee-b153-379630c3e48f"
+    },
+    {
+      "card_uuid": "e7c41a9e-2e79-5d71-baca-8b5516ca671d",
+      "card_name": "Goblin Bombardment",
+      "scryfall_id": "cef7d5ac-d7a4-45a8-b780-6f19e2adc4c6"
+    },
+    {
+      "card_uuid": "e8755a49-c8d6-5d36-bb60-6c11bc876c95",
+      "card_name": "Goblin Trashmaster",
+      "scryfall_id": "3f95fec8-99f6-4ce5-bfc3-426a568ee053"
+    },
+    {
+      "card_uuid": "e8b82cd5-fecd-5015-84ee-8e5b2457a636",
+      "card_name": "Strixhaven Stadium",
+      "scryfall_id": "bcf0d751-5c47-4531-add4-acd07b82adf5"
+    },
+    {
+      "card_uuid": "ea4d9c9c-00c1-5abf-aba1-f92fec78226d",
+      "card_name": "Goblin Warchief",
+      "scryfall_id": "43227330-f863-4bd9-81c8-12b0f8865ca3"
+    },
+    {
+      "card_uuid": "f519bb5b-2bec-51c4-8ce1-2f6062167cb5",
+      "card_name": "Goblin Burrows",
+      "scryfall_id": "385d9176-a215-4de8-ba35-bc093744a350"
+    },
+    {
+      "card_uuid": "f618fa47-ebc9-5c44-b7f7-7742d7392228",
+      "card_name": "Goblin War Strike",
+      "scryfall_id": "738fecfd-1119-4dcb-acd6-ec9715d9c074"
+    },
+    {
+      "card_uuid": "f979b0af-1625-5bbc-96f8-e999cf6901fd",
+      "card_name": "Voracious Dragon",
+      "scryfall_id": "7a2ab319-bad8-4695-b56c-3654ba3389c5"
+    },
+    {
+      "card_uuid": "fef5a7dc-3415-52fc-81a3-e9cd1927c1b9",
+      "card_name": "Reckless Bushwhacker",
+      "scryfall_id": "0405b1b9-976a-4aaf-bec6-fa006decea74"
+    },
+    {
+      "card_uuid": "842b1caa-1be0-5000-b9c3-f0afe70c1527",
+      "card_name": "Krenko's Command",
+      "scryfall_id": "b07d96a1-87a0-45ff-ae6e-230deaf44dca"
+    }
+  ],
+  "sideboard": [
+    {
+      "card_uuid": "fab36c87-62c2-56a5-9e8c-2fe8b3416ff9",
+      "card_name": "Krenko, Mob Boss",
+      "scryfall_id": "27141cae-3ca1-4a4f-933f-9608bbcf9bd9"
+    }
+  ],
+  "meta": {
+    "name": "Krenko",
+    "description": "",
+    "tags": "",
+    "thumbnail_card": "Krenko, Mob Boss  [SB]",
+    "thumbnail_scryfall_id": "27141cae-3ca1-4a4f-933f-9608bbcf9bd9"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "deck": [
+    {
+      "card_uuid": "1130add5-7160-5229-8478-4914bb83cd8e",
+      "card_name": "Urza's Rebuff",
+      "scryfall_id": "8a6f90b3-450c-490a-b6d0-2393c4646c85"
+    },
+    {
+      "card_uuid": "1130add5-7160-5229-8478-4914bb83cd8e",
+      "card_name": "Urza's Rebuff",
+      "scryfall_id": "8a6f90b3-450c-490a-b6d0-2393c4646c85"
+    },
+    {
+      "card_uuid": "1c7aa0bd-cffb-51c4-a34e-4f6941bc15e6",
+      "card_name": "Urza's Cave",
+      "scryfall_id": "926916ed-2f22-4ba9-9427-194886ad6c1e"
+    },
+    {
+      "card_uuid": "53040571-7dc5-5dbc-be7b-e36e172093d4",
+      "card_name": "Urza's Factory",
+      "scryfall_id": "410b0cf2-fc2b-4fdd-b12f-10a65f504166"
+    },
+    {
+      "card_uuid": "b40c7fbe-77c3-5862-82f4-0bf2e78c1344",
+      "card_name": "Urza's Incubator",
+      "scryfall_id": "fa0469f1-c347-445e-a684-b77f500c3893"
+    },
+    {
+      "card_uuid": "21dfd03f-5104-588b-acff-95c68bde4edc",
+      "card_name": "Urza's Armor",
+      "scryfall_id": "e40375cf-8649-4f06-9e08-f0577f35d1bf"
+    },
+    {
+      "card_uuid": "4690bfdc-d744-562f-ae90-4151108eb0ee",
+      "card_name": "Urza's Sylex",
+      "scryfall_id": "3000d1c6-dbb3-4e65-b428-dbf167bb8797"
+    },
+    {
+      "card_uuid": "286fd366-82c8-5948-8101-d10bcf67fbf1",
+      "card_name": "Urza, Planeswalker",
+      "scryfall_id": "40a01679-3224-427e-bd1d-b797b0ab68b7"
+    }
+  ],
+  "sideboard": [],
+  "meta": {
+    "name": "Urza",
+    "description": "opis",
+    "tags": "Burn, Group Hug",
+    "thumbnail_card": "Urza's Cave",
+    "thumbnail_scryfall_id": "926916ed-2f22-4ba9-9427-194886ad6c1e"
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "deck": [
+    {
+      "card_uuid": "044e7db1-a470-5c5d-812c-5ebfdfacb1b1",
+      "card_name": "Ezio Auditore da Firenze",
+      "scryfall_id": "dae9ee75-30b8-4e24-af8b-031c816d3221"
+    },
+    {
+      "card_uuid": "044e7db1-a470-5c5d-812c-5ebfdfacb1b1",
+      "card_name": "Ezio Auditore da Firenze",
+      "scryfall_id": "dae9ee75-30b8-4e24-af8b-031c816d3221"
+    },
+    {
+      "card_uuid": "044e7db1-a470-5c5d-812c-5ebfdfacb1b1",
+      "card_name": "Ezio Auditore da Firenze",
+      "scryfall_id": "dae9ee75-30b8-4e24-af8b-031c816d3221"
+    },
+    {
+      "card_uuid": "044e7db1-a470-5c5d-812c-5ebfdfacb1b1",
+      "card_name": "Ezio Auditore da Firenze",
+      "scryfall_id": "dae9ee75-30b8-4e24-af8b-031c816d3221"
+    },
+    {
+      "card_uuid": "044e7db1-a470-5c5d-812c-5ebfdfacb1b1",
+      "card_name": "Ezio Auditore da Firenze",
+      "scryfall_id": "dae9ee75-30b8-4e24-af8b-031c816d3221"
+    },
+    {
+      "card_uuid": "044e7db1-a470-5c5d-812c-5ebfdfacb1b1",
+      "card_name": "Ezio Auditore da Firenze",
+      "scryfall_id": "dae9ee75-30b8-4e24-af8b-031c816d3221"
+    }
+  ],
+  "sideboard": [
+    {
+      "card_uuid": "642b71eb-8669-5621-9b0a-a09c8d1ebac2",
+      "card_name": "Leonardo da Vinci",
+      "scryfall_id": "283d04a5-3639-42de-b940-ffa7e609e527"
+    },
+    {
+      "card_uuid": "642b71eb-8669-5621-9b0a-a09c8d1ebac2",
+      "card_name": "Leonardo da Vinci",
+      "scryfall_id": "283d04a5-3639-42de-b940-ffa7e609e527"
+    },
+    {
+      "card_uuid": "642b71eb-8669-5621-9b0a-a09c8d1ebac2",
+      "card_name": "Leonardo da Vinci",
+      "scryfall_id": "283d04a5-3639-42de-b940-ffa7e609e527"
+    },
+    {
+      "card_uuid": "642b71eb-8669-5621-9b0a-a09c8d1ebac2",
+      "card_name": "Leonardo da Vinci",
+      "scryfall_id": "283d04a5-3639-42de-b940-ffa7e609e527"
+    },
+    {
+      "card_uuid": "642b71eb-8669-5621-9b0a-a09c8d1ebac2",
+      "card_name": "Leonardo da Vinci",
+      "scryfall_id": "283d04a5-3639-42de-b940-ffa7e609e527"
+    },
+    {
+      "card_uuid": "642b71eb-8669-5621-9b0a-a09c8d1ebac2",
+      "card_name": "Leonardo da Vinci",
+      "scryfall_id": "283d04a5-3639-42de-b940-ffa7e609e527"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    },
+    {
+      "card_uuid": "c8c8ebb9-43e7-5112-a15a-b6690604eff3",
+      "card_name": "A Golden Opportunity",
+      "scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+    }
+  ],
+  "meta": {
+    "name": "123",
+    "description": "",
+    "tags": "",
+    "thumbnail_card": "A Golden Opportunity  [SB]",
+    "thumbnail_scryfall_id": "651be3e2-0d26-4def-98c1-3e526e650fe5"
+  }
+}

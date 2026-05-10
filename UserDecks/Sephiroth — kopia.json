@@ -1,0 +1,513 @@
+{
+  "deck": [
+    {
+      "card_uuid": "01c0a75b-3bf1-51e3-9960-da9e843a3858",
+      "card_name": "Flare of Malice",
+      "scryfall_id": "19efb9ce-62eb-4cbf-b01e-979f3fd09ba6"
+    },
+    {
+      "card_uuid": "055890d1-1ca8-5d81-ae86-8497f366f45b",
+      "card_name": "The Masamune",
+      "scryfall_id": "fc408575-8ef7-4043-b6b7-b38cef7c97d1"
+    },
+    {
+      "card_uuid": "07c28e35-2175-5aa1-8e10-53163c57252d",
+      "card_name": "Zulaport Cutthroat",
+      "scryfall_id": "b43a15b7-e013-4353-8643-cbcc8263714e"
+    },
+    {
+      "card_uuid": "08e20421-92d7-5536-970f-022627409c74",
+      "card_name": "Nykthos, Shrine to Nyx",
+      "scryfall_id": "920bbc28-1a57-4dc3-86e9-6a491a4afa1e"
+    },
+    {
+      "card_uuid": "0bd8fca0-eae7-538f-999e-97b3a79d77d7",
+      "card_name": "Blood Artist",
+      "scryfall_id": "693dd112-d04a-4404-8fce-74f7e5497312"
+    },
+    {
+      "card_uuid": "0bf470a2-5d71-5df4-bd0a-d9331d1f791b",
+      "card_name": "Braids, Arisen Nightmare",
+      "scryfall_id": "4ff97c69-6a6b-401c-b0a1-55fa81045d19"
+    },
+    {
+      "card_uuid": "0c12b504-af7d-585e-9a3a-e9c0ddb26202",
+      "card_name": "Deadly Rollick",
+      "scryfall_id": "c61fa2c0-63c0-4dc2-9f17-5a00530e3348"
+    },
+    {
+      "card_uuid": "0e29d428-9a42-50ab-9f25-133e94588d16",
+      "card_name": "Reassembling Skeleton",
+      "scryfall_id": "dd82846e-f119-4b27-a795-7b1ceebab4b0"
+    },
+    {
+      "card_uuid": "0e734f1c-c314-5c6c-8688-1df32ad42629",
+      "card_name": "Super Shredder",
+      "scryfall_id": "a6000825-81bd-4deb-b115-c52c7890de2a"
+    },
+    {
+      "card_uuid": "143b1d96-3ba7-52c2-9a0a-8e995e3625b3",
+      "card_name": "Carrion Feeder",
+      "scryfall_id": "083f4ccc-9cfc-44b1-af77-304b65bd878b"
+    },
+    {
+      "card_uuid": "14db4347-7490-512e-acd9-c1799fb8338a",
+      "card_name": "Forsaken Miner",
+      "scryfall_id": "1679f74d-00f8-436c-9f8c-aa3f843a546c"
+    },
+    {
+      "card_uuid": "15dcb36c-b915-5b55-8b6c-fb0f4ab272ff",
+      "card_name": "Withering Torment",
+      "scryfall_id": "38048d14-3463-4157-951f-1d68ec78a64e"
+    },
+    {
+      "card_uuid": "195e4f16-e40c-594c-b901-7f0519c75633",
+      "card_name": "Urborg, Tomb of Yawgmoth",
+      "scryfall_id": "4116f1c7-9191-4d92-81ca-54d9ae3c8166"
+    },
+    {
+      "card_uuid": "1eb37f49-43b5-5904-9ab8-4e4bc7ac0938",
+      "card_name": "High Market",
+      "scryfall_id": "3c99e02f-52e7-4a42-87dc-966034be79c7"
+    },
+    {
+      "card_uuid": "1efdffb4-b951-56de-bb18-f441905fa120",
+      "card_name": "Victimize",
+      "scryfall_id": "1303644e-d406-4136-8524-9d99f0b318ac"
+    },
+    {
+      "card_uuid": "248c6819-b527-545a-8e6f-fe9d978e6674",
+      "card_name": "Mortuary Mire",
+      "scryfall_id": "44082a22-406f-4050-b1be-de4f3e0fde5e"
+    },
+    {
+      "card_uuid": "28af757d-5e16-5725-9a81-d3b8b1bd97d8",
+      "card_name": "Culling the Weak",
+      "scryfall_id": "50c33f18-0a5c-4e46-ab0d-6e450915594f"
+    },
+    {
+      "card_uuid": "2a47cc9b-4e34-59b4-aea5-4f0aadfcc8a1",
+      "card_name": "Black Market Connections",
+      "scryfall_id": "9bac8176-d0db-4397-820d-acbdd3264377"
+    },
+    {
+      "card_uuid": "2bc48561-7ad0-5da3-9935-454e17f5c690",
+      "card_name": "Jet Medallion",
+      "scryfall_id": "7f85698a-821f-452d-9e31-e525c0100f2d"
+    },
+    {
+      "card_uuid": "32c6af93-5535-5353-9798-61da9127cca5",
+      "card_name": "Skullclamp",
+      "scryfall_id": "04733881-38a3-404c-837f-fad3fc5a5647"
+    },
+    {
+      "card_uuid": "36aa563f-4c24-5875-959f-0e746ab7f8d7",
+      "card_name": "Plaguecrafter",
+      "scryfall_id": "5c03e00b-034d-4a26-9fc2-f25fc2dfc661"
+    },
+    {
+      "card_uuid": "44655c66-f06b-5afa-9707-3fd1cbb5ef81",
+      "card_name": "Accursed Marauder",
+      "scryfall_id": "5da14d86-0780-4821-a799-96f64b377df4"
+    },
+    {
+      "card_uuid": "45634668-e09f-5276-baf0-384dbdb34e02",
+      "card_name": "Witch's Cottage",
+      "scryfall_id": "b87891cd-b457-4dff-8d18-a7eaf6748fc6"
+    },
+    {
+      "card_uuid": "55121999-d723-5c41-b01c-06d3183fe849",
+      "card_name": "Phyrexian Altar",
+      "scryfall_id": "95d9f93c-50a8-41a9-be98-d1900bf1c12f"
+    },
+    {
+      "card_uuid": "579ee755-5e39-5a90-948d-9f085d0c1965",
+      "card_name": "Merciless Executioner",
+      "scryfall_id": "7c588d7a-e352-40a0-9fc7-55c7b4bfd013"
+    },
+    {
+      "card_uuid": "58f6dcbd-9072-59d3-9206-88a96c782e66",
+      "card_name": "Fleshbag Marauder",
+      "scryfall_id": "f71e4391-04a8-4df8-9d52-3a3480bcd5b6"
+    },
+    {
+      "card_uuid": "5ad3166a-1694-5462-9c92-61c26dd4cfd0",
+      "card_name": "Bloodghast",
+      "scryfall_id": "fdceefe6-f083-4955-b53a-8e6f8aeb2083"
+    },
+    {
+      "card_uuid": "601ae15b-f7b8-5a06-b0e1-6f769d42944b",
+      "card_name": "Cabal Coffers",
+      "scryfall_id": "1aaa1062-fbdc-4de3-a572-08d997603c7e"
+    },
+    {
+      "card_uuid": "6142471f-0415-5289-92fb-d62140618b53",
+      "card_name": "Black Market",
+      "scryfall_id": "4e71f0a2-0c22-4be1-b9ba-c4603a5c71e5"
+    },
+    {
+      "card_uuid": "7075951c-fc0c-52e9-b26e-4ce50e1f1ca7",
+      "card_name": "Command Beacon",
+      "scryfall_id": "166fa02f-e456-48ca-8ac3-d217afceff4d"
+    },
+    {
+      "card_uuid": "72bec6ee-7912-554e-b066-07c64d80ed72",
+      "card_name": "Ashnod's Altar",
+      "scryfall_id": "eab611c3-3a24-4033-864f-084b71317320"
+    },
+    {
+      "card_uuid": "786439eb-32e9-5ac9-922d-94f7605fe194",
+      "card_name": "Warren Soultrader",
+      "scryfall_id": "b334e4c6-d316-4141-8889-f95afcc04701"
+    },
+    {
+      "card_uuid": "7fb06063-3cbb-56de-811d-eab8e92698ad",
+      "card_name": "Yawgmoth, Thran Physician",
+      "scryfall_id": "b5a79f5d-d0df-4799-ac3a-84305e3af0c9"
+    },
+    {
+      "card_uuid": "826ecc32-f430-5737-b2fe-4557cde1bcd2",
+      "card_name": "Bitterbloom Bearer",
+      "scryfall_id": "7127164d-f2a3-4d79-b6db-93507ff5ab47"
+    },
+    {
+      "card_uuid": "88a40cfb-3f1e-5e5b-8bb8-3b44e574bac3",
+      "card_name": "Viscera Seer",
+      "scryfall_id": "535d8c19-c108-4fca-9918-2fcfc32e673d"
+    },
+    {
+      "card_uuid": "8e186e43-08f8-5e67-a5ac-552acb092b87",
+      "card_name": "Phyrexian Tower",
+      "scryfall_id": "05b2cc68-1d20-421f-9800-af0996071554"
+    },
+    {
+      "card_uuid": "9ae329c0-7f18-5139-b229-89dadbe595ce",
+      "card_name": "Tevesh Szat, Doom of Fools",
+      "scryfall_id": "8f244716-78ab-46f5-b6e9-fc1e6db28052"
+    },
+    {
+      "card_uuid": "9b3292e8-01ad-5489-8116-a27f8bdf1bc2",
+      "card_name": "The One Ring",
+      "scryfall_id": "93de9042-cc62-4ade-8d8d-68fdbc84bfae"
+    },
+    {
+      "card_uuid": "9ee74cdc-17f8-5e59-91e9-f50edd57fd69",
+      "card_name": "Dictate of Erebos",
+      "scryfall_id": "9f06db70-95f9-41eb-8e5f-8bc56fd34c09"
+    },
+    {
+      "card_uuid": "9f578a4d-5d48-5cca-883a-2592f88d5bb0",
+      "card_name": "Nine-Lives Familiar",
+      "scryfall_id": "988c23f6-59fe-49f9-a9ce-9881dccb7033"
+    },
+    {
+      "card_uuid": "a7b919a9-2d6a-5f3d-8c32-cbe6626a8ae9",
+      "card_name": "Razaketh, the Foulblooded",
+      "scryfall_id": "1fae3264-ff83-423e-915b-2f48d775b306"
+    },
+    {
+      "card_uuid": "a848e0fe-80c9-5fee-bd72-1445f20dc463",
+      "card_name": "Bojuka Bog",
+      "scryfall_id": "6e1d1e83-c34a-46af-8aec-ff698446099f"
+    },
+    {
+      "card_uuid": "a85eb72e-2a35-5c0e-88c9-2c7ebd285291",
+      "card_name": "Bitterblossom",
+      "scryfall_id": "b9640cbf-b016-410e-9eff-e8924883517b"
+    },
+    {
+      "card_uuid": "aaac4748-5875-501e-956c-7096ca43e53e",
+      "card_name": "K'rrik, Son of Yawgmoth",
+      "scryfall_id": "3592fbe4-8588-486e-99ba-c327b0b6ba24"
+    },
+    {
+      "card_uuid": "b93edb62-9114-5499-8f84-b15dbe30c9d5",
+      "card_name": "Dark Ritual",
+      "scryfall_id": "c4d24ff3-315d-44cd-8c27-d8ad6972e027"
+    },
+    {
+      "card_uuid": "c1370d2e-b28a-5b17-be26-a3fd54228df7",
+      "card_name": "Necropotence",
+      "scryfall_id": "222cfbec-8839-43fa-95a0-2ea91b59515c"
+    },
+    {
+      "card_uuid": "c29d9ba2-2197-54f8-b1f1-ffcd16718e35",
+      "card_name": "Lightning Greaves",
+      "scryfall_id": "e6cec97f-0a2b-4543-a02e-d5e42d337790"
+    },
+    {
+      "card_uuid": "c5c88002-3a6d-50fa-9c80-fcb8e2623512",
+      "card_name": "Volrath's Stronghold",
+      "scryfall_id": "43bf015b-152e-4d67-b773-e75fb2487a32"
+    },
+    {
+      "card_uuid": "c699a4f4-1295-5cce-89d4-e7c0fda5a1b5",
+      "card_name": "Ayara, First of Locthwain",
+      "scryfall_id": "ed0ace28-9a33-4f0d-b8c8-f5517f20ccf1"
+    },
+    {
+      "card_uuid": "cc73d672-3f79-5a7d-989d-e00bcabee7da",
+      "card_name": "Gray Merchant of Asphodel",
+      "scryfall_id": "430fcd3e-a70a-4554-9c48-1a1b11d0a95c"
+    },
+    {
+      "card_uuid": "cd9266d6-ec6e-5e3d-9247-6597e9617aad",
+      "card_name": "Plague of Vermin",
+      "scryfall_id": "6c6aca69-1624-420f-b83e-290a2c38291e"
+    },
+    {
+      "card_uuid": "d00f968b-3b85-5108-81d2-be46429e2741",
+      "card_name": "Shredder, Shadow Master",
+      "scryfall_id": "ddf4d3c9-bef9-4796-91ef-3d5beebae571"
+    },
+    {
+      "card_uuid": "d062d47b-8899-5b12-9949-cfee54158e10",
+      "card_name": "The Meathook Massacre",
+      "scryfall_id": "dce4819c-7f2f-4bed-b02d-d2b7a6c2ad9a"
+    },
+    {
+      "card_uuid": "d5783732-6927-5fed-b498-ce1b9a5402ab",
+      "card_name": "Toxic Deluge",
+      "scryfall_id": "d00fa18f-d50a-4d3f-929e-91f29141b1df"
+    },
+    {
+      "card_uuid": "d9d341a0-d98e-5853-a9f7-cad10384317f",
+      "card_name": "Jadar, Ghoulcaller of Nephalia",
+      "scryfall_id": "92218f51-5b3f-4c4f-b472-7c03daaccc03"
+    },
+    {
+      "card_uuid": "da46f56f-f4a8-58de-8a30-f6bd1de92add",
+      "card_name": "Gisa, the Hellraiser",
+      "scryfall_id": "db7c07b2-02b2-4e62-bf1b-4848e06eec28"
+    },
+    {
+      "card_uuid": "dd9a53c1-0f4a-5bd6-8e75-7741d7189d4c",
+      "card_name": "Swiftfoot Boots",
+      "scryfall_id": "aae09e17-b881-492c-ba47-8f381c09755d"
+    },
+    {
+      "card_uuid": "ddb45742-fab2-5989-880f-681a2834148b",
+      "card_name": "Chthonian Nightmare",
+      "scryfall_id": "ce5dd2c1-b6e0-4914-b5c9-7dd451c29e22"
+    },
+    {
+      "card_uuid": "ddf5cd53-89a6-517e-9d70-3de592d82cd3",
+      "card_name": "Gravecrawler",
+      "scryfall_id": "951ff2ed-9af0-4551-929a-ba6679fc2e15"
+    },
+    {
+      "card_uuid": "e649bbf4-7653-5c0b-a0b2-3c6cda41843c",
+      "card_name": "Shizo, Death's Storehouse",
+      "scryfall_id": "2de9a046-3db1-436e-b666-ba96e2e8c5db"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ec72e59f-bc37-50fd-a1b5-3afac5a402b3",
+      "card_name": "Swamp",
+      "scryfall_id": "f6497c73-4bbb-4923-8151-8234c98ca6d4"
+    },
+    {
+      "card_uuid": "ed1c7c1d-0e7e-5da3-852b-3a5c4302a31d",
+      "card_name": "Sanguine Bond",
+      "scryfall_id": "6296e928-6995-469f-a5fb-acb3e0989659"
+    },
+    {
+      "card_uuid": "ed303a09-ded7-5205-b709-325df7ec1aa2",
+      "card_name": "Ophiomancer",
+      "scryfall_id": "66d80dd1-b944-4cb2-8578-b4dbcabbbc1e"
+    },
+    {
+      "card_uuid": "eec5f5e7-f2c9-5648-b947-a558f12563d4",
+      "card_name": "Unearth",
+      "scryfall_id": "b1f73271-b70f-40ae-be64-f8de7805923a"
+    },
+    {
+      "card_uuid": "f180c680-0dc9-5132-a713-65fdc4eefa75",
+      "card_name": "Grave Pact",
+      "scryfall_id": "bfd23186-6796-4430-86c5-f0d5337bbc91"
+    },
+    {
+      "card_uuid": "f1a5b6bc-56ed-56b5-a020-2cf74ae624b2",
+      "card_name": "Pitiless Plunderer",
+      "scryfall_id": "8ba8b02a-8a05-40cd-8b83-51fd0cc0a7a5"
+    },
+    {
+      "card_uuid": "f25efe6f-2339-5fb3-8f36-5fc118f9cd15",
+      "card_name": "Nether Traitor",
+      "scryfall_id": "911d2271-8998-4193-9d1a-1768c5dfaaad"
+    },
+    {
+      "card_uuid": "f27a1816-ab1b-5940-b27e-04f5aec84cb0",
+      "card_name": "Reanimate",
+      "scryfall_id": "bee3dad4-88d8-424c-b3f8-d089b6891fb8"
+    },
+    {
+      "card_uuid": "f422725e-b808-5c84-bbb5-c53fdeedad09",
+      "card_name": "Dreadhorde Invasion",
+      "scryfall_id": "241a6a3b-8809-4d22-bf1e-c4620c609aba"
+    },
+    {
+      "card_uuid": "f751c966-a89e-54b0-963e-35a5c133797e",
+      "card_name": "Bolas's Citadel",
+      "scryfall_id": "24b2833e-6c08-4f33-8481-f65f2a063c60"
+    },
+    {
+      "card_uuid": "f7e0779d-e40f-5974-b524-409971f71514",
+      "card_name": "Spymaster's Vault",
+      "scryfall_id": "3d5fbb30-abfc-4e79-8ce5-bbb04a241c9f"
+    },
+    {
+      "card_uuid": "f9e2074c-269f-5e4c-ad19-9fcf23efbab1",
+      "card_name": "Liliana, Dreadhorde General",
+      "scryfall_id": "cb28d217-795e-4320-a032-cd713f7ecc8a"
+    },
+    {
+      "card_uuid": "fb0481bd-0ad1-588e-9cd6-8661298171e5",
+      "card_name": "Cabal Stronghold",
+      "scryfall_id": "0bda51ef-ee3e-48d4-92e2-c9083bbe0f80"
+    },
+    {
+      "card_uuid": "fb726a85-46da-5564-857b-4ac16569ff36",
+      "card_name": "Crypt Ghast",
+      "scryfall_id": "623c9804-42c4-4b69-bc39-f70d96929d07"
+    },
+    {
+      "card_uuid": "fe19ba78-b922-5ce5-8ad9-276a3cfabf57",
+      "card_name": "Sol Ring",
+      "scryfall_id": "e07f656c-97b5-4147-821a-edbb49f34e19"
+    },
+    {
+      "card_uuid": "feb5dd4f-57f0-54c4-acb9-cca2d402fd9c",
+      "card_name": "Exquisite Blood",
+      "scryfall_id": "4cd54279-57f5-4cd9-b524-4f094bd2fc36"
+    },
+    {
+      "card_uuid": "ff5986b7-ba79-5f73-aaee-c4aa1ef23266",
+      "card_name": "Imp's Mischief",
+      "scryfall_id": "0eb0e8e7-266f-441e-b1cd-12b8ec3f7d71"
+    },
+    {
+      "card_uuid": "ffb49fa3-82ca-5a9d-92d3-7ffbdf4870bb",
+      "card_name": "Tombstone Stairwell",
+      "scryfall_id": "f8fe2f99-7ec2-490c-8ec3-aa2fb4680826"
+    },
+    {
+      "card_uuid": "08438b77-41e3-5bdf-bbe4-5c76a95f04d5",
+      "card_name": "Malakir Rebirth // Malakir Mire",
+      "scryfall_id": "609d3ecf-f88d-4268-a8d3-4bf2bcf5df60"
+    },
+    {
+      "card_uuid": "d7929718-8a74-5fba-85bc-093f49ad6770",
+      "card_name": "Midgar, City of Mako // Reactor Raid",
+      "scryfall_id": "8a837256-6bb4-4a60-962d-d2793548d26c"
+    }
+  ],
+  "sideboard": [
+    {
+      "card_uuid": "b4baf463-2edb-508e-b1a8-9de930d8049f",
+      "card_name": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+      "scryfall_id": "85eaf5e7-77dc-4842-a70c-ce4ac7f724df"
+    }
+  ],
+  "meta": {
+    "name": "Sephiroth",
+    "description": "",
+    "tags": "",
+    "thumbnail_card": "Midgar, City of Mako // Reactor Raid",
+    "thumbnail_scryfall_id": "8a837256-6bb4-4a60-962d-d2793548d26c"
+  }
+}
